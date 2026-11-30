@@ -15,6 +15,11 @@ That is my [Secure AI Gateway](https://github.com/sumeet9shah/secure-ai-gateway)
 **Currently:** cybersecurity working student  
 Working on retrieval augmented generation (RAG) for security documents.
 
+2.5 years in identity and access management at Accenture, now an M.Sc. Information Technology student at TH OWL.
+
+Open to a Master's thesis or internship from April 2027. [Let's talk on LinkedIn](https://linkedin.com/in/sumeet-dharmesh-shah).
+
+
 ## What I've built
 
 | | Project | What I did |
