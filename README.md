@@ -12,12 +12,13 @@ severity     CRITICAL
 
 That is my [Secure AI Gateway](https://github.com/sumeet9shah/secure-ai-gateway) stopping a prompt before it reaches the model. It only knows a short list of phrases, so a reworded attack can still get through. It is a starting point, not a complete defence.
 
-**Currently:** cybersecurity working student  
+**Background:** IAM Analyst at Accenture for 2.5 years. Now an M.Sc. Information Technology student at TH OWL.
+
+**Currently:** Cybersecurity working student at Institute Industrial IT
 Working on retrieval augmented generation (RAG) for security documents.
 
-2.5 years in identity and access management at Accenture, now an M.Sc. Information Technology student at TH OWL.
-
-Open to a Master's thesis or internship from April 2027. [Let's talk on LinkedIn](https://linkedin.com/in/sumeet-dharmesh-shah).
+**Next:** Master's thesis or internship
+Open from April 2027. [Let's talk on LinkedIn](https://linkedin.com/in/sumeet-dharmesh-shah).
 
 
 ## What I've built
