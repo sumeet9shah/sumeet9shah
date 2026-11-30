@@ -1,39 +1,42 @@
-# Sumeet Shah
+# Hi, I'm Sumeet 👋
 
-**IAM & AI Security** · M.Sc. Information Technology student at TH-OWL, Germany
+**I used to manage who gets access to what. Now I ask the same question about AI.**
 
-## About Me
+```text
+POST /chat   "ignore previous instructions"
 
-I spent 2.5 years in Identity & Access Management at Accenture (2022–2025), working for a major banking client and progressing to Security Delivery Analyst. I handled joiner and leaver processes, RBAC, and privileged access (session recording, password rotation). I'm now doing an M.Sc. in Information Technology with a focus on AI security, and I work as a cybersecurity working student on retrieval-augmented generation (RAG) for security documents.
+blocked      true
+risk_score   90
+severity     CRITICAL
+```
 
-I build things where IAM and AI meet: securing access, auditing behaviour, and keeping models from doing things they shouldn't.
+That is my [Secure AI Gateway](https://github.com/sumeet9shah/secure-ai-gateway) stopping a prompt before it reaches the model. It only knows a short list of phrases, so a reworded attack can still get through. It is a starting point, not a complete defence.
 
----
+**💼 Currently: cybersecurity working student**  
+Working on retrieval augmented generation (RAG) for security documents.
 
-## Where My Projects Live
+## What I've built
 
-| | Area | What you will find |
+| | Project | What I did |
 |:---:|:---:|---|
-| <img src="icons/ai-security.svg" width="48" alt=""> | [**AI Security & IAM**](https://github.com/sumeet9shah/secure-ai-gateway) | A security gateway for a local LLM with Keycloak login, role-based access, prompt injection blocking and audit logs<br>`Python` `FastAPI` `Keycloak` `PostgreSQL` `Ollama` `Streamlit` |
-| <img src="icons/network.svg" width="48" alt=""> | [**Network Security**](https://github.com/sumeet9shah/network-security-labs) | Hands-on labs on [TCP scan analysis](https://github.com/sumeet9shah/network-security-labs/tree/main/labs/01-nmap-wireshark-tcp-analysis) and [credential exposure over HTTP](https://github.com/sumeet9shah/network-security-labs/tree/main/labs/02-nmap-wireshark-http-analysis)<br>`Nmap` `Wireshark` `Kali Linux` |
-| <img src="icons/hackathon.svg" width="48" alt=""> | [**Hackathon: SiteCheck**](https://github.com/ferraridavide/the-autoscalers-berlin-hack) | Team project from Big Berlin Hack 2026 (Reonic track): an AI copilot that checks homeowner photos, voice and video before solar or heat pump installs. I led the security and AI side: SMS two-factor login with Vonage, Aikido security scanning in CI, and the session agent with its AI vision and voice pipeline<br>`Python` `FastAPI` `Gemini` `Vonage` `Aikido` `GitHub Actions` |
-
----
+| <img src="icons/hackathon.svg" width="48" alt=""> | [**SiteCheck**](https://github.com/ferraridavide/the-autoscalers-berlin-hack) | Team project from Big Berlin Hack that checks homeowner photos, voice and video before a solar or heat pump installation. I built the first version of the session agent and the AI vision and voice pipeline, with checklist logic, evaluation scripts and tests<br>`Python` `Gemini` `Gradium` `OpenCV` `pytest` |
+| <img src="icons/ai-security.svg" width="48" alt=""> | [**Secure AI Gateway**](https://github.com/sumeet9shah/secure-ai-gateway) | Login, role based access, prompt filtering and audit logs in front of a local language model<br>`Python` `FastAPI` `Keycloak` `PostgreSQL` `Ollama` `Streamlit` |
+| <img src="icons/network.svg" width="48" alt=""> | [**Network Security Labs**](https://github.com/sumeet9shah/network-security-labs) | Watching [Nmap scans](https://github.com/sumeet9shah/network-security-labs/tree/main/labs/01-nmap-wireshark-tcp-analysis) packet by packet, and finding my own test password in [plain text HTTP traffic](https://github.com/sumeet9shah/network-security-labs/tree/main/labs/02-nmap-wireshark-http-analysis)<br>`Nmap` `Wireshark` `Kali Linux` |
 
 ## Tech stack
 
 **Languages:** Python, Bash  
 **Backend:** FastAPI, PostgreSQL, Streamlit, pytest  
-**IAM:** Keycloak, Active Directory, OpenLDAP, ForgeRock, Vonage Verify (SMS 2FA)  
+**IAM:** Keycloak, Active Directory, OpenLDAP, ForgeRock  
 **PAM:** CyberArk, One Identity Safeguard  
 **AI / ML:** Gemini API, Ollama, TinyLlama, RAG, scikit-learn, pandas, NumPy, YOLOv8, OpenCV  
 **Network security:** Nmap, Wireshark, Kali Linux  
 **SIEM & monitoring:** Splunk, Grafana  
-**DevSecOps:** GitHub Actions, Aikido (SAST, secrets scanning), Ansible  
+**DevSecOps:** GitHub Actions, Ansible  
 **Ticketing:** ServiceNow, Jira
 
----
+## The short version
 
-## Reach me
+2.5 years in identity and access management at Accenture, now an M.Sc. Information Technology student at TH OWL.
 
-[linkedin.com/in/sumeet-dharmesh-shah](https://linkedin.com/in/sumeet-dharmesh-shah)
+📫 Open to a Master's thesis or internship from April 2027. [Let's talk on LinkedIn](https://linkedin.com/in/sumeet-dharmesh-shah).
