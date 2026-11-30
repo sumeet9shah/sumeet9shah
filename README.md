@@ -40,9 +40,3 @@ Open from April 2027. [Let's talk on LinkedIn](https://linkedin.com/in/sumeet-dh
 **SIEM & monitoring:** Splunk, Grafana  
 **DevSecOps:** GitHub Actions, Ansible  
 **Ticketing:** ServiceNow, Jira
-
-## The short version
-
-2.5 years in identity and access management at Accenture, now an M.Sc. Information Technology student at TH OWL.
-
-Open to a Master's thesis or internship from April 2027. [Let's talk on LinkedIn](https://linkedin.com/in/sumeet-dharmesh-shah).
