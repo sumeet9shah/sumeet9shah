@@ -18,7 +18,7 @@ That is my [Secure AI Gateway](https://github.com/sumeet9shah/secure-ai-gateway)
 Working on retrieval augmented generation (RAG) for security documents.
 
 **Next:** Master's thesis or internship
-Open from April 2027. [Let's talk on LinkedIn]([https://linkedin.com/in/sumeet-dharmesh-shah](https://www.linkedin.com/in/sumeet-dharmesh-shah-89511b211/)).
+Open from April 2027. [Let's talk on LinkedIn](https://www.linkedin.com/in/sumeet-dharmesh-shah-89511b211/).
 
 
 ## What I've built
