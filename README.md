@@ -14,7 +14,7 @@ That is my [Secure AI Gateway](https://github.com/sumeet9shah/secure-ai-gateway)
 
 **Background:** IAM Analyst at Accenture for 2.5 years. Now an M.Sc. Information Technology student at TH OWL.
 
-**Currently:** Cybersecurity working student at Institute Industrial IT
+**Currently:** Cybersecurity working student at Institute Industrial IT   
 Working on retrieval augmented generation (RAG) for security documents.
 
 **Next:** Master's thesis or internship
